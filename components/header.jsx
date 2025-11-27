@@ -4,13 +4,13 @@ import netlifyLogo from 'public/netlify-logo.svg';
 import githubLogo from 'public/images/github-mark-white.svg';
 
 const navItems = [
-    { linkText: 'Home', href: '/' },
-    { linkText: 'Revalidation', href: '/revalidation' },
-    { linkText: 'Image CDN', href: '/image-cdn' },
-    { linkText: 'Edge Function', href: '/edge' },
-    { linkText: 'Blobs', href: '/blobs' },
-    { linkText: 'Classics', href: '/classics' },
-    { linkText: 'Middleware', href: '/middleware' },
+    { linkText: 'Acceuil', href: '/' },
+    { linkText: 'Notre histoire', href: '/revalidation' },
+    { linkText: 'Ruckfield', href: '/image-cdn' },
+    { linkText: 'S.Oliver', href: '/edge' },
+    { linkText: 'Armita', href: '/blobs' },
+    { linkText: 'Ikao', href: '/classics' },
+    { linkText: 'Nos accessoires', href: '/middleware' },
     { linkText: 'Routing', href: '/routing' }
 ];
 
